@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand colors -->
+    <color name="coral">#FF6B6B</color>
+    <color name="coral_light">#FFF5F5</color>
+    <color name="turquoise">#4ECDC4</color>
+    
+    <!-- Background and surface -->
+    <color name="background">#F8F9FA</color>
+    <color name="surface">#FFFFFF</color>
+    
+    <!-- Text colors -->
+    <color name="text_primary">#2D3436</color>
+    <color name="text_secondary">#636E72</color>
+    <color name="text_muted">#B2BEC3</color>
+    
+    <!-- Border and divider -->
+    <color name="border">#DFE6E9</color>
+    
+    <!-- Semantic colors -->
+    <color name="amber">#F59E0B</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
